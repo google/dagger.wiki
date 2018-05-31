@@ -10,7 +10,7 @@ The bug is fixed in Dagger 2.17, and many components will continue to build when
 ## Example #1:
 
 
-```
+```java
 @Singleton
 @Component(modules = FooModule.class)
 interface ParentComponent {
@@ -40,7 +40,7 @@ The fix here is to simply install `FooModule` in `ChildComponent` instead of `Pa
 ## Example #2:
 
 
-```
+```java
 @Component(modules = SkyBlueModule.class)
 interface ParentComponent {
   ChildComponent child();
